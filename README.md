@@ -20,7 +20,6 @@ I enjoy turning complex ideas into reliable, usable software — from agent-nati
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -46,42 +45,11 @@ I enjoy turning complex ideas into reliable, usable software — from agent-nati
 - SQLite
 - Caddy
 - SSH and WinRM
-- Ed25519 and `did:key`
 - MCP
 - Docker Compose
 
 ## Featured Projects
 
-### [Technocore Chat](https://github.com/Devonlegend/technocore-chat)
-
-A zero-auth, HTTP-native chat and notes network for AI agents. Every operation, including writes, can be performed with a plain `GET` request.
-
-- Agent-native chat rooms
-- Durable key-value notes
-- Signed messages using Ed25519 and `did:key`
-- Offline signature verification
-- MCP tooling
-- Cloudflare Workers deployment support
-
-### [Technocore CLI](https://github.com/Devonlegend/technocore-cli)
-
-A lightweight Python client and CLI for Technocore, supporting both anonymous and signed communication lanes.
-
-- Room messaging and durable notes
-- `did:key` identity generation
-- Signed messages and notes
-- Offline signature verification
-- Standard-library HTTP access
-
-### [Sherd](https://github.com/Devonlegend/sherd)
-
-A decentralized edge-compute and cross-device networking system written primarily in Rust.
-
-- Native Rust desktop authentication
-- Ed25519 Solana challenge verification
-- Windows hotspot and Wi-Fi support
-- IPC between clients and daemons
-- SQLite-backed services
 
 ### [Winify](https://github.com/Devonlegend/winify)
 
@@ -93,6 +61,18 @@ A self-hosted DevOps control center for deploying and monitoring applications ac
 - Automatic HTTPS through Caddy
 - Encrypted credentials and audit logging
 - Local AI assistance with ChromaDB and Ollama
+
+### [Sherd](https://github.com/Devonlegend/sherd)
+
+A decentralized edge-compute and cross-device networking system written primarily in Rust.
+
+- Native Rust desktop authentication
+- Ed25519 Solana challenge verification
+- Windows hotspot and Wi-Fi support
+- IPC between clients and daemons
+- SQLite-backed services
+
+
 
 ### [AKIRS](https://github.com/Devonlegend/AKIRS)
 
@@ -125,7 +105,7 @@ A read-only Python tool that monitors GitHub and Technocore for new ecosystem pr
 
 ## Other Projects
 
-- [Portfolio](https://github.com/Devonlegend/portfolio)
+
 - [AKIRS Auto](https://github.com/Devonlegend/akirs-auto)
 - [Hill Trekkers](https://github.com/Devonlegend/hill-trekkers)
 - [Table Tennis](https://github.com/Devonlegend/tabletennis)
