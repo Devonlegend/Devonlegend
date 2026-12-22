@@ -1,42 +1,100 @@
-# Hi, I'm Edmund Antai 👋
+<h1 align="center">Hi, I'm Edmund Antai 👋</h1>
+<h3 align="center">Software Engineer | Backend Developer | Blockchain Developer | DevOps & AI Infrastructure</h3>
  
-**Software engineer** building backend systems, AI infrastructure, developer tools and web apps. I like turning complex ideas into reliable, usable software.
+## About Me
  
-## 🛠️ Stack
+I build practical systems that turn complex ideas into reliable, usable software: backend services, AI infrastructure, deployment automation and web applications.
  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+- **Backend & Web:** APIs and full-stack apps with Django, FastAPI and Next.js.
+- **Blockchain:** Solana apps with Anchor programs, wallet sign-in and on-chain records.
+- **DevOps:** Self-hosted deployment pipelines for Docker and Windows IIS, with signed webhooks and rollbacks.
+- **Local-first AI:** RAG and knowledge systems with Ollama and ChromaDB.
+- **Networking & Security:** Decentralized edge compute, cryptographic identity and signed communications.
+- **Civic Tech:** Business intelligence and public-service platforms.
+ 
+## Tech Stack
+ 
+### Languages & Frameworks
+ 
+![Python](https://img.shields.io/badge/Python-Django_|_FastAPI-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-Next.js_|_Node.js-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-Systems_|_Networking-000000?style=flat-square&logo=rust&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
  
-## 🚀 Featured Projects
+### Blockchain
  
-| Project | What it does |
-|---|---|
-| [**Winify**](https://github.com/Devonlegend/winify) | Self-hosted DevOps control center for Windows IIS and Linux/Docker deployments and monitoring |
-| [**Sherd**](https://github.com/Devonlegend/sherd) | Decentralized edge-compute and cross-device networking, written mainly in Rust |
-| [**AKIRS**](https://github.com/Devonlegend/AKIRS) | Business intelligence and lead enrichment for advertisers in Akwa Ibom and Uyo |
-| [**Mbo Youth Empowerment**](https://github.com/Devonlegend/Mbo_youths_emp) | Scholarship and grant platform built with Next.js and Django REST |
-| [**Technocore Watcher**](https://github.com/Devonlegend/technocore-watcher) | Read-only Python monitor for new Technocore ecosystem projects |
-| [**Awesome Technocore**](https://github.com/Devonlegend/awesome-technocore) | Curated directory of Technocore tools, guides and integrations |
+![Solana](https://img.shields.io/badge/Solana-Web3-9945FF?style=flat-square&logo=solana&logoColor=white)
+![Anchor](https://img.shields.io/badge/Anchor-Smart_Contracts-000000?style=flat-square)
  
-## 🔭 Current Interests
+### Data & AI
  
-Agent-native protocols · Local-first AI and RAG · Cryptographic identity · Edge computing · Civic tech
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-Caching_|_Celery-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-Local_LLMs-000000?style=flat-square&logo=ollama&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-RAG-5A45FF?style=flat-square)
  
-## 📊 GitHub Activity
+### Infrastructure
+ 
+![Docker](https://img.shields.io/badge/Docker-DevOps-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-Servers-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-HTTPS-1F88C0?style=flat-square&logo=caddy&logoColor=white)
+ 
+## Featured Projects
+ 
+### TrystSol
+ 
+Proof-of-build for projects launching on Solana: wallet sign-in, independent milestone review and on-chain records. Built with Anchor, Next.js and Django, and demonstrated on Devnet.
+ 
+→ **GitHub:** [Devonlegend/TrystSol](https://github.com/Devonlegend/TrystSol)
+ 
+---
+ 
+### Winify
+ 
+Self-hosted DevOps control center for deploying and monitoring apps on Windows IIS and Linux/Docker, with encrypted credentials, audit logging and local AI assistance.
+ 
+→ **Docs:** [winify.space](https://winify.space) · **GitHub:** [Devonlegend/winify](https://github.com/Devonlegend/winify)
+ 
+---
+ 
+### Sherd
+ 
+Decentralized edge-compute and cross-device networking system, written mainly in Rust, with Ed25519 Solana challenge verification.
+ 
+→ **GitHub:** [Devonlegend/sherd](https://github.com/Devonlegend/sherd)
+ 
+---
+ 
+### AKIRS
+ 
+Business intelligence and lead enrichment for businesses advertising in Akwa Ibom and Uyo, with a local RAG chatbot.
+ 
+→ **GitHub:** [Devonlegend/AKIRS](https://github.com/Devonlegend/AKIRS)
+ 
+---
+ 
+### Mbo Youth Empowerment
+ 
+Scholarship and grant platform with a Next.js frontend, Django REST backend and Paystack payments.
+ 
+→ **Live:** [mboempowerment.com](https://mboempowerment.com) ·
+ 
+---
+ 
+### Technocore Tools
+ 
+A read-only Python monitor for new ecosystem projects, plus a curated directory of Technocore tools and guides.
+ 
+→ **GitHub:** [technocore-watcher](https://github.com/Devonlegend/technocore-watcher) · [awesome-technocore](https://github.com/Devonlegend/awesome-technocore)
+ 
+## GitHub Activity
  
 [![GitHub Streak](https://streak-stats.demolab.com?user=Devonlegend&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
  
-## 📫 Connect
+## Let's Connect
  
-[GitHub](https://github.com/Devonlegend) · [Portfolio](https://github.com/Devonlegend/portfolio)
+[![GitHub](https://img.shields.io/badge/GitHub-Devonlegend-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Devonlegend)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Edmund_Antai-0A66C2?style=flat-square)](https://github.com/Devonlegend/portfolio)
+[![X](https://img.shields.io/badge/X-DevEdmund-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/DevEdmund)
  
